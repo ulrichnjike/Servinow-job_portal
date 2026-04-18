@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1327785_job_po_0.admin" name="x_1327785_job_po_0.admin">d210434ac3180310da7dbfcdd40131ae</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-18 18:35:07</sys_created_on>
+        <sys_id>9210434ac3180310da7dbfcdd40131b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>d210434ac3180310da7dbfcdd40131ae</sys_name>
+        <sys_package display_value="Job Portal" source="x_1327785_job_po_0">1610434ac3180310da7dbfcdd4013186</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Job Portal">1610434ac3180310da7dbfcdd4013186</sys_scope>
+        <sys_update_name>sys_embedded_help_role_9210434ac3180310da7dbfcdd40131b2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-18 18:35:07</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
